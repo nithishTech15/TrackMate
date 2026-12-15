@@ -1,0 +1,3 @@
+-keep class com.example.trackmate.TrackMateApp { *; }
+-keep class com.example.trackmate.** { *; }
+-keep class io.realm.kotlin.** { *; }

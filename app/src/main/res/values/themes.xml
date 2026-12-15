@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TrackMate" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/tm_primary</item>
+        <item name="colorOnPrimary">@color/tm_on_primary</item>
+        <item name="colorPrimaryContainer">@color/tm_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/tm_on_primary_container</item>
+        <item name="colorSecondary">@color/tm_secondary</item>
+        <item name="colorSecondaryContainer">@color/tm_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/tm_on_secondary_container</item>
+        <item name="android:colorBackground">@color/tm_background</item>
+        <item name="colorSurface">@color/tm_surface</item>
+        <item name="colorSurfaceVariant">@color/tm_surface_variant</item>
+        <item name="android:statusBarColor">@color/tm_surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
